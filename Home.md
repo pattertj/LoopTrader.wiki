@@ -28,7 +28,7 @@ The goal for LoopTrader is to provide a flexible engine for running one or more 
 * Local storage for trades and orders
 * Support for notifications and interactions through tools like Telegram  
 
-LoopTrdaer is very much a work in progress and is currently not feature complete. See the [Issues](https://github.com/pattertj/LoopTrader/issues) for what remains open, or to make a suggestion.
+LoopTrader is very much a work in progress and is currently not feature complete. See the [Issues](https://github.com/pattertj/LoopTrader/issues) for what remains open, or to make a suggestion.
 
 ## How To Use
 
