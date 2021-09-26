@@ -1,17 +1,13 @@
 
 <h1 align="center">
   <br>
-  <a href="https://github.com/pattertj/LoopTrader/"><img src="https://i.ibb.co/KqRpvVN/stock-exchange-app-2.png" alt="LoopTrader" width="200"></a><br>
-  LoopTrader
+  <a href="https://github.com/pattertj/LoopTrader/"><img src="https://socialify.git.ci/pattertj/looptrader/image?description=1&font=Inter&forks=0&language=1&logo=https%3A%2F%2Fi.ibb.co%2FKqRpvVN%2Fstock-exchange-app-2.png&owner=1&pattern=Charlie%20Brown&stargazers=0&theme=Dark" alt="LoopTrader" width="600"></a>
   <br>
 </h1>
 
 <p align="center">
 <img src="https://img.shields.io/github/last-commit/pattertj/LoopTrader"> <img src="https://img.shields.io/github/workflow/status/pattertj/looptrader/PythonBuild?style=flat"> <img src="https://img.shields.io/github/workflow/status/pattertj/looptrader/CodeQL?style=flat&label=CodeQL"> <img src="https://img.shields.io/github/forks/pattertj/LoopTrader?style=flat"> <img src="https://img.shields.io/github/stars/pattertj/LoopTrader?style=flat"> <img src="https://img.shields.io/github/license/pattertj/LoopTrader?style=flat">
 </p>
-
-<h4 align="center">An extensible options trading bot built on top of Python.</h4>
-
 <p align="center">
   <a href="#key-features">Key Features</a> •
   <a href="#how-to-use">How To Use</a> •
