@@ -48,10 +48,6 @@ The required configuration parameters should be set up in LoopTrader's [.env](ht
     TELEGRAM_TOKEN= ""
     TELEGRAM_CHATID= ""
 
-### Configuring Sqlite3
-
-Sqlite3 is still in development.
-
 ### Configuring Strategies
 
 Strategies are currently configured in-code when the object is initialized. I plan to move this to YAML in a future enhancement.
@@ -88,7 +84,7 @@ The Notifier abstract class is how we can receive notifications and interact wit
 
 ### Database
 
-The Database abstract class provides the scaffolding CRUD operations for various concrete local storage implementations. Currently, this portion is not functional, but the plan is to provide support for [Sqlite](https://sqlite.org/index.html) initially.
+The Database abstract class provides the scaffolding CRUD operations for various concrete local storage implementations.
 
 ### Strategy
 
